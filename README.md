@@ -1,4 +1,5 @@
 - 👋 Hi, I’m Pouya
 - 👀 I’m interested in Programming
 - 💞️ I’m looking to collaborate on new things
-- 📫 How to reach me : pouya1364@gmail.com
+- 📫 How to reach me: pouya1364@gmail.com
+- 🔀 Merged PRs: https://github.com/search?q=is:pr+is:merged+author:pouya1364+-user:pouya1364
