@@ -3,4 +3,4 @@
 - 💞️ I’m looking to collaborate on new things
 - 📫 How to reach me: pouya1364@gmail.com
 - 🔀 Merged open-source [PRs](https://github.com/search?q=is:pr+is:merged+author:pouya1364+-user:pouya1364&type=pullrequests)
-- Open [PRs](https://github.com/search?q=is:pr+is:open+author:pouya1364+-user:pouya1364&type=pullrequests)
+- ⤴️ Open [PRs](https://github.com/search?q=is:pr+is:open+author:pouya1364+-user:pouya1364&type=pullrequests)
