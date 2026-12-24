@@ -1,6 +1,6 @@
 # Pouya Amani
 
-**Senior Full-Stack Engineer working with PHP (Symfony, Laravel), Go, TypeScript and React. Based in Germany.**
+**Senior Full-Stack Engineer working with PHP (Symfony), Go, TypeScript and React. Based in Germany.**
 
 I build web applications, developer tools and AI agent tooling, and I fix bugs in open-source software other people depend on.
 
