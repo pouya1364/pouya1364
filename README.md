@@ -31,9 +31,13 @@ I build web applications, developer tools and AI agent tooling, and I fix bugs i
 ## Libraries
 
 - [**probabilistic-php**](https://github.com/pouya1364/probabilistic-php): Bloom filters, HyperLogLog and more in pure PHP, with [Laravel](https://github.com/pouya1364/probabilistic-laravel) and [Symfony](https://github.com/pouya1364/probabilistic-bundle) integrations
-- [**dateparse**](https://github.com/pouya1364/dateparse): parse dates in unknown formats in Go; a drop-in replacement for araddon/dateparse
+- [**dateparse**](https://github.com/pouya1364/dateparse): parse dates in unknown formats in Go; fixes silent errors in araddon/dateparse, which it can replace with one line
 - [**pkgsite**](https://github.com/pouya1364/pkgsite): typed Go client for the pkg.go.dev API
 - [**de-plz**](https://github.com/pouya1364/de-plz): German postal code validation and state lookup for TypeScript, also for [PHP](https://github.com/pouya1364/de-plz-php) and [Laravel](https://github.com/pouya1364/de-plz-laravel)
+
+## Writing
+
+- [The Go date parser that turns 1PM into January](https://dev.to/pouya1364/the-go-date-parser-that-turns-1pm-into-january-77k)
 
 ## Contact
 
