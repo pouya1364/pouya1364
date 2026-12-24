@@ -1,6 +1,40 @@
-- 👋 Hi, I’m Pouya
-- 👀 I’m interested in Programming
-- 💞️ I’m looking to collaborate on new things
-- 📫 How to reach me: pouya1364@gmail.com
-- 🔀 Merged open-source [PRs](https://github.com/search?q=is:pr+is:merged+author:pouya1364+-user:pouya1364&type=pullrequests)
-- ⤴️ Open [PRs](https://github.com/search?q=is:pr+is:open+author:pouya1364+-user:pouya1364&type=pullrequests)
+# Pouya Amani
+
+**Senior Full-Stack Engineer working with PHP (Symfony, Laravel), Go, TypeScript and React. Based in Germany.**
+
+I build web applications, developer tools and AI agent tooling, and I fix bugs in open-source software other people depend on.
+
+## AI and agent tooling
+
+- [**paperwork-desk**](https://github.com/pouya1364/paperwork-desk): explains official letters and bills, with deadlines computed by script from verified country rules instead of guessed by a model
+- [**subagent-doctor**](https://github.com/pouya1364/subagent-doctor): finds out why a custom coding subagent doesn't load or get used, and what each one costs
+- [**skill-recorder**](https://github.com/pouya1364/skill-recorder): finds workflows you repeat with a coding agent and turns them into reusable skills
+
+## Open-source contributions
+
+**Merged**
+
+- **Hugo**: [stopped `truncate` from cutting character references in half](https://github.com/gohugoio/hugo/pull/15787)
+- **urfave/cli**: [skip nil values from a map source](https://github.com/urfave/cli/pull/2588)
+- **chroma**: [PowerShell ternaries and label colons](https://github.com/alecthomas/chroma/pull/1670), [Rego raw strings](https://github.com/alecthomas/chroma/pull/1666)
+- **mimetype**: [detect AIFF-C files](https://github.com/gabriel-vasile/mimetype/pull/879)
+- **tablewriter**: [keep multi-line Markdown headers on one line](https://github.com/olekukonko/tablewriter/pull/404)
+
+**In review**
+
+- **PHP**: [`opcache.preload` silently ignored in FPM pools](https://github.com/php/php-src/pull/26501), [`array_key_exists()` copying the symbol table](https://github.com/php/php-src/pull/26490)
+- **Go**: [final sigma handling in `x/text/cases`](https://github.com/golang/text/pull/91), [duplicate import removal in `x/tools`](https://github.com/golang/tools/pull/750)
+- **sqlc**: [function overload resolution](https://github.com/sqlc-dev/sqlc/pull/4763)
+
+[All merged pull requests](https://github.com/search?q=is:pr+is:merged+author:pouya1364+-user:pouya1364&type=pullrequests)
+
+## Libraries
+
+- [**probabilistic-php**](https://github.com/pouya1364/probabilistic-php): Bloom filters, HyperLogLog and more in pure PHP, with [Laravel](https://github.com/pouya1364/probabilistic-laravel) and [Symfony](https://github.com/pouya1364/probabilistic-bundle) integrations
+- [**dateparse**](https://github.com/pouya1364/dateparse): parse dates in unknown formats in Go; a drop-in replacement for araddon/dateparse
+- [**pkgsite**](https://github.com/pouya1364/pkgsite): typed Go client for the pkg.go.dev API
+- [**de-plz**](https://github.com/pouya1364/de-plz): German postal code validation and state lookup for TypeScript, also for [PHP](https://github.com/pouya1364/de-plz-php) and [Laravel](https://github.com/pouya1364/de-plz-laravel)
+
+## Contact
+
+[pouya1364@gmail.com](mailto:pouya1364@gmail.com)
