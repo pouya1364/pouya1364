@@ -14,6 +14,7 @@ I build web applications, developer tools and AI agent tooling, and I fix bugs i
 
 **Merged**
 
+- **Symfony**: [stop HttpClient from reusing a connection to the wrong IP with the `resolve` option](https://github.com/symfony/symfony/pull/71013)
 - **Hugo**: [stopped `truncate` from cutting character references in half](https://github.com/gohugoio/hugo/pull/15787)
 - **urfave/cli**: [skip nil values from a map source](https://github.com/urfave/cli/pull/2588)
 - **chroma**: [PowerShell ternaries and label colons](https://github.com/alecthomas/chroma/pull/1670), [Rego raw strings](https://github.com/alecthomas/chroma/pull/1666)
@@ -22,6 +23,7 @@ I build web applications, developer tools and AI agent tooling, and I fix bugs i
 
 **In review**
 
+- **Symfony**: [ignored webhooks answered as rejected](https://github.com/symfony/symfony/pull/71015)
 - **PHP**: [`opcache.preload` silently ignored in FPM pools](https://github.com/php/php-src/pull/26501), [`array_key_exists()` copying the symbol table](https://github.com/php/php-src/pull/26490)
 - **Go**: [final sigma handling in `x/text/cases`](https://github.com/golang/text/pull/91), [duplicate import removal in `x/tools`](https://github.com/golang/tools/pull/750)
 - **sqlc**: [function overload resolution](https://github.com/sqlc-dev/sqlc/pull/4763)
