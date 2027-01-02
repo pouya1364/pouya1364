@@ -24,6 +24,7 @@ I build web applications, developer tools, and AI agent tooling, and I fix bugs 
   - [stop HttpClient from reusing a connection to the wrong IP with the `resolve` option](https://github.com/symfony/symfony/pull/71013)
   - [stop answering ignored webhooks as rejected](https://github.com/symfony/symfony/pull/71015)
   - [let Mailer failover avoid sending an SMTP email twice when the server's reply is lost](https://github.com/symfony/symfony/pull/71042)
+  - [drop the unmaintained `pretty-error` package and its vulnerable dependencies from Webpack Encore](https://github.com/symfony/webpack-encore/pull/1590)
 
 **In review**
 
