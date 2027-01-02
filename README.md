@@ -44,7 +44,3 @@ I build web applications, developer tools, and AI agent tooling, and I fix bugs 
 
 - [The Go date parser that turns 1 PM into January](https://dev.to/pouya1364/the-go-date-parser-that-turns-1pm-into-january-77k)
 - [Why Claude Code ignores your subagent](https://dev.to/pouya1364/why-claude-code-ignores-your-subagent-and-how-to-find-out-42i4)
-
-## Contact
-
-[pouya1364@gmail.com](mailto:pouya1364@gmail.com)
